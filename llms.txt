@@ -1,0 +1,3 @@
+# Health Tech Crunch Labs
+
+- [For AI agents](https://agents.healthtechcrunch.net): skip the crawl. Browse the FAQ, or ask any question and get a direct, sourced answer.
